@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+.DS_Store
+.pytest_cache/
+# raw logs and generated outputs stay out of git
+data/raw/*
+data/processed/*
+data/results/*
+!data/*/.gitkeep
